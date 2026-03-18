@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "451222823525",
+    "project_id": "emergency-safety-app-a564a",
+    "storage_bucket": "emergency-safety-app-a564a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451222823525:android:4253c0dc82a8b80a7a1c8c",
+        "android_client_info": {
+          "package_name": "com.example.emeregency_safety_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "451222823525-h1c4ssehv5v91jtf3lcvf9fni6544j7v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.emeregency_safety_app",
+            "certificate_hash": "fb0fa45c535569f7685abbbc73b6b45fd2f51610"
+          }
+        },
+        {
+          "client_id": "451222823525-g7ien3vh9eklirmhpcqs9bcsbakt8o5e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3wsuSo4jKnD5X8hTV7ZjM7w4dffqzZP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "451222823525-g7ien3vh9eklirmhpcqs9bcsbakt8o5e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
