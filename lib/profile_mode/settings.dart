@@ -360,7 +360,7 @@ class _SafetySettingsSubPageState extends State<SafetySettingsSubPage> {
                 secondary: const Icon(Icons.mic, color: Colors.purpleAccent),
                 value: _isVoiceEnabled,
                 activeTrackColor: Colors.purpleAccent,
-                activeColor: Colors.white,
+                activeThumbColor: Colors.white,
                 onChanged: (val) {
                   setState(() => _isVoiceEnabled = val);
                 },
